@@ -133,9 +133,9 @@ function vitrine() {
   const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
 
   const sites = [
-    { key: 'tempera', href: 'demos/tempera/index.html' },
-    { key: 'bento', href: 'demos/bento/index.html' },
     { key: 'prensa', href: 'demos/prensa/index.html' },
+    { key: 'bento', href: 'demos/bento/index.html' },
+    { key: 'tempera', href: 'demos/tempera/index.html' },
   ];
   const mob = isMob();
   const W = mob ? 1.62 : 3.3, H = mob ? 3.5 : 2.06, R = mob ? 2.15 : 3.5;
