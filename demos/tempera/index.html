@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.remove('no-js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Têmpera — Clube de Força e Performance em Pinheiros</title>
+<meta name="description" content="Têmpera é um clube de treino em Pinheiros, São Paulo: musculação, personal training, funcional e recuperação em 2.400 m² com acompanhamento de coaches. Agende uma semana experimental.">
+<meta name="theme-color" content="#151413">
+<link rel="canonical" href="https://tempera.example/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Têmpera — Clube de Força e Performance">
+<meta property="og:description" content="Treino sério, ambiente silencioso, coaches que acompanham cada série. Pinheiros, São Paulo.">
+<meta property="og:url" content="https://tempera.example/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HealthClub","name":"Têmpera — Clube de Força e Performance","description":"Academia premium fictícia, criada como demonstração de portfólio da 309 Sites Empire.","address":{"@type":"PostalAddress","streetAddress":"Rua dos Pinheiros, 1309 (endereço demonstrativo)","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"05:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"07:00","closes":"18:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- SVG defs compartilhados: grão, luz, metal -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-temper" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#EAD9A4"/><stop offset=".22" stop-color="#D8B06A"/><stop offset=".42" stop-color="#AE7440"/><stop offset=".6" stop-color="#7B4660"/><stop offset=".78" stop-color="#4A3F7E"/><stop offset="1" stop-color="#3D6BA6"/>
+    </linearGradient>
+    <linearGradient id="g-steel" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5b5650"/><stop offset=".45" stop-color="#2a2725"/><stop offset=".55" stop-color="#1b1918"/><stop offset="1" stop-color="#34302c"/>
+    </linearGradient>
+    <linearGradient id="g-plate" x1="0" x2="1">
+      <stop offset="0" stop-color="#0c0b0b"/><stop offset=".5" stop-color="#262321"/><stop offset=".62" stop-color="#3a3530"/><stop offset="1" stop-color="#0f0e0d"/>
+    </linearGradient>
+    <linearGradient id="g-beam" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#F3E2B8" stop-opacity=".55"/><stop offset=".7" stop-color="#D8B06A" stop-opacity=".08"/><stop offset="1" stop-color="#D8B06A" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="g-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E9CF93" stop-opacity=".42"/><stop offset=".6" stop-color="#A9703F" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-vign" cx=".5" cy=".45" r=".75">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/>
+    </radialGradient>
+    <linearGradient id="g-window" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#C9D4E4"/><stop offset="1" stop-color="#6D7F9C"/>
+    </linearGradient>
+    <linearGradient id="g-wood" x1="0" x2="1">
+      <stop offset="0" stop-color="#3a2416"/><stop offset=".5" stop-color="#6b4226"/><stop offset="1" stop-color="#2b1a10"/>
+    </linearGradient>
+    <filter id="f-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .5 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="f-blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="f-soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <g id="plate-l">
+      <rect x="0" y="-92" width="26" height="184" rx="5" fill="url(#g-plate)"/>
+      <rect x="28" y="-80" width="22" height="160" rx="5" fill="url(#g-plate)"/>
+      <rect x="52" y="-56" width="16" height="112" rx="4" fill="url(#g-plate)"/>
+      <rect x="0" y="-92" width="2" height="184" fill="#E9CF93" opacity=".35"/>
+    </g>
+    <g id="post"><rect x="-9" y="0" width="18" height="520" fill="url(#g-steel)"/><rect x="-9" y="0" width="2" height="520" fill="#E9CF93" opacity=".25"/></g>
+    <g id="bell"><path d="M-22 -40 a22 22 0 0 1 44 0 v8 h-10 v-6 a12 12 0 0 0 -24 0 v6 h-10z" fill="#1d1b1a"/><circle cx="0" cy="0" r="34" fill="url(#g-plate)"/><path d="M-26 -14 a30 30 0 0 1 20 -16" stroke="#E9CF93" stroke-opacity=".35" stroke-width="2" fill="none"/></g>
+    <g id="mill"><path d="M0 0 L150 -18 L170 -10 L30 12 Z" fill="#1c1a19"/><rect x="128" y="-120" width="10" height="104" fill="#2a2725" transform="skewX(8)"/><rect x="110" y="-128" width="54" height="16" rx="3" fill="#2f2b28"/><rect x="0" y="10" width="170" height="8" fill="#0b0a0a"/></g>
+  </defs>
+</svg>
+
+<header class="nav" data-nav>
+  <a class="brand" href="#topo" aria-label="Têmpera, voltar ao início">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="6" width="32" height="6" fill="currentColor"/><rect x="17" y="12" width="6" height="22" fill="currentColor"/><rect x="4" y="32" width="32" height="2" fill="url(#g-temper)"/></svg>
+    <span>Têmpera</span>
+  </a>
+  <nav class="nav-links" aria-label="Principal">
+    <a href="#clube">O clube</a><a href="#espacos">Espaços</a><a href="#treinos">Treinos</a><a href="#planos">Planos</a><a href="#coaches">Coaches</a><a href="#visita">Onde estamos</a>
+  </nav>
+  <a class="btn btn-sm nav-cta" href="#agendar">Agendar visita</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn><span class="sr">Abrir menu</span><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <nav aria-label="Menu móvel">
+    <a href="#clube">O clube</a><a href="#espacos">Espaços</a><a href="#treinos">Treinos</a><a href="#planos">Planos</a><a href="#coaches">Coaches</a><a href="#visita">Onde estamos</a>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn" href="#agendar">Agendar visita</a>
+    <p>Seg a sex, 5h às 23h<br>Sáb e dom, 7h às 18h</p>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo" aria-labelledby="hero-title">
+  <div class="hero-scene" data-parallax>
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Barra olímpica carregada sob um único feixe de luz, no salão de força da Têmpera">
+      <rect width="1600" height="1000" fill="#121110"/>
+      <rect y="620" width="1600" height="380" fill="#191716"/>
+      <g opacity=".5"><use href="#post" x="180" y="80"/><use href="#post" x="300" y="80"/><use href="#post" x="1320" y="60"/><use href="#post" x="1440" y="60"/></g>
+      <rect x="160" y="210" width="160" height="12" fill="#2a2725" opacity=".6"/><rect x="1300" y="190" width="160" height="12" fill="#2a2725" opacity=".6"/>
+      <polygon points="1040,0 1290,0 1480,770 840,770" fill="url(#g-beam)" class="beam"/>
+      <ellipse cx="1160" cy="780" rx="400" ry="90" fill="url(#g-pool)"/>
+      <g transform="translate(1160 690) scale(.82)">
+        <rect x="-470" y="-6" width="940" height="12" rx="6" fill="url(#g-steel)"/>
+        <rect x="-470" y="-6" width="940" height="2" fill="#F3E2B8" opacity=".5"/>
+        <g transform="translate(-420 0) scale(-1 1)"><use href="#plate-l"/></g>
+        <g transform="translate(420 0)"><use href="#plate-l"/></g>
+        <rect x="-430" y="-12" width="12" height="24" fill="#3a3530"/><rect x="418" y="-12" width="12" height="24" fill="#3a3530"/>
+      </g>
+      <ellipse cx="1160" cy="770" rx="420" ry="12" fill="#000" opacity=".55" filter="url(#f-soft)"/>
+      <g fill="#F3E2B8" class="dust"><circle cx="1060" cy="220" r="1.6" opacity=".6"/><circle cx="1130" cy="330" r="1.1" opacity=".5"/><circle cx="1010" cy="420" r="1.4" opacity=".45"/><circle cx="1180" cy="160" r="1" opacity=".5"/><circle cx="1220" cy="480" r="1.3" opacity=".4"/><circle cx="1090" cy="560" r="1" opacity=".35"/><circle cx="1150" cy="260" r=".9" opacity=".5"/></g>
+      <rect width="1600" height="1000" fill="url(#g-vign)"/>
+      <rect width="1600" height="1000" filter="url(#f-grain)" opacity=".16"/>
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <p class="hero-kicker reveal-load" style="--d:.15s">Clube de força e performance em Pinheiros, São Paulo</p>
+    <h1 id="hero-title" class="hero-title">
+      <span class="line"><span style="--d:.25s">Força se constrói</span></span>
+      <span class="line"><span style="--d:.38s">sob carga e com tempo.</span></span>
+    </h1>
+    <p class="hero-sub reveal-load" style="--d:.6s">Um salão de 2.400 m² sem música alta, sem fila nos racks e com um coach que conhece o seu histórico de cargas. Você treina; a gente cuida do resto.</p>
+    <div class="hero-ctas reveal-load" style="--d:.72s">
+      <a class="btn" href="#agendar">Agendar semana experimental</a>
+      <a class="btn btn-ghost" href="#planos">Ver planos</a>
+    </div>
+  </div>
+  <div class="hero-word" aria-hidden="true">
+    <span class="word">TÊMPERA</span>
+    <span class="temper-strip"></span>
+  </div>
+  <dl class="hero-facts reveal-load" style="--d:.9s">
+    <div><dt>Alunos por coach</dt><dd>1 para 18</dd></div>
+    <div><dt>Racks de agachamento</dt><dd>14</dd></div>
+    <div><dt>Aberto</dt><dd>5h às 23h</dd></div>
+  </dl>
+</section>
+
+<!-- SOBRE / MANIFESTO -->
+<section class="about band" id="clube" aria-labelledby="about-title">
+  <div class="about-grid">
+    <div class="about-copy">
+      <h2 id="about-title" class="h2 reveal">Têmpera é o tratamento que deixa o aço mais forte depois do fogo.</h2>
+      <p class="lead reveal">O nome vem da metalurgia. O aço é aquecido, resfriado e aquecido de novo, com controle, até ganhar resistência sem perder flexibilidade. É assim que pensamos o treino: estímulo, recuperação e progressão medidos, semana após semana.</p>
+      <dl class="principles">
+        <div class="reveal"><dt>Progressão registrada</dt><dd>Cada carga, série e percepção de esforço fica no seu histórico. O coach ajusta o plano a cada quatro semanas com base nos números, não no achismo.</dd></div>
+        <div class="reveal"><dt>Lotação limitada</dt><dd>Aceitamos no máximo 900 membros. Nos horários de pico, o salão nunca passa de 70 pessoas, para que o rack esteja livre quando você chegar.</dd></div>
+        <div class="reveal"><dt>Recuperação faz parte do plano</dt><dd>Sauna seca, banheira de imersão fria e sala de mobilidade estão incluídas, porque o corpo fica mais forte no descanso, não durante a série.</dd></div>
+      </dl>
+    </div>
+    <figure class="about-fig reveal">
+      <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Detalhe de anilha de ferro fundido com marcação de 20 quilos">
+        <rect width="800" height="1000" fill="#171514"/>
+        <circle cx="470" cy="520" r="420" fill="url(#g-plate)"/>
+        <circle cx="470" cy="520" r="420" fill="none" stroke="#E9CF93" stroke-opacity=".18" stroke-width="3"/>
+        <circle cx="470" cy="520" r="330" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="18"/>
+        <circle cx="470" cy="520" r="318" fill="none" stroke="#E9CF93" stroke-opacity=".12" stroke-width="2"/>
+        <circle cx="470" cy="520" r="120" fill="#0e0d0c"/>
+        <circle cx="470" cy="520" r="48" fill="#050505"/>
+        <circle cx="470" cy="520" r="48" fill="none" stroke="url(#g-temper)" stroke-width="4"/>
+        <text x="470" y="320" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="120" fill="#2c2926" letter-spacing="6">20 KG</text>
+        <text x="470" y="318" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="120" fill="none" stroke="#E9CF93" stroke-opacity=".22" stroke-width="1.5" letter-spacing="6">20 KG</text>
+        <path d="M140 300 A420 420 0 0 1 400 110" stroke="#F3E2B8" stroke-opacity=".5" stroke-width="5" fill="none" filter="url(#f-soft)"/>
+        <rect width="800" height="1000" fill="url(#g-vign)"/>
+        <rect width="800" height="1000" filter="url(#f-grain)" opacity=".18"/>
+      </svg>
+      <figcaption>Anilhas de ferro fundido calibradas, conferidas a cada trimestre.</figcaption>
+    </figure>
+  </div>
+
+  <blockquote class="manifesto reveal" aria-label="Manifesto da Têmpera">
+    <p>Não prometemos transformação em trinta dias. Prometemos um lugar onde a barra está sempre carregada, o coach sabe o seu nome e o progresso é medido em quilos, não em curtidas.</p>
+    <footer>Manifesto Têmpera</footer>
+  </blockquote>
+</section>
+
+<!-- ESTRUTURA -->
+<section class="spaces band" id="espacos" aria-labelledby="spaces-title">
+  <div class="sec-head">
+    <h2 id="spaces-title" class="h2 reveal">Quatro ambientes, cada um com um trabalho.</h2>
+    <div class="carousel-ctl">
+      <button class="icon-btn" type="button" data-prev aria-label="Ambiente anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button class="icon-btn" type="button" data-next aria-label="Próximo ambiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+  </div>
+  <div class="track" data-track tabindex="0" aria-label="Ambientes da academia, role para os lados">
+    <article class="space">
+      <div class="space-img">
+        <svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Fileira de racks de agachamento em perspectiva no salão de força">
+          <rect width="900" height="640" fill="#141312"/><rect y="430" width="900" height="210" fill="#1b1918"/>
+          <polygon points="0,430 900,430 900,640 0,640" fill="#000" opacity=".2"/>
+          <g><use href="#post" x="90" y="-30" transform="scale(1)"/><use href="#post" x="250" y="-30"/><rect x="80" y="150" width="180" height="10" fill="#2f2b28"/><rect x="60" y="260" width="220" height="8" rx="4" fill="url(#g-steel)"/></g>
+          <g transform="translate(330 40) scale(.75)"><use href="#post" x="90" y="0"/><use href="#post" x="250" y="0"/><rect x="80" y="160" width="180" height="10" fill="#2f2b28"/><rect x="60" y="290" width="220" height="8" rx="4" fill="url(#g-steel)"/></g>
+          <g transform="translate(560 90) scale(.55)" opacity=".8"><use href="#post" x="90" y="0"/><use href="#post" x="250" y="0"/><rect x="80" y="160" width="180" height="10" fill="#2f2b28"/><rect x="60" y="290" width="220" height="8" rx="4" fill="url(#g-steel)"/></g>
+          <g transform="translate(720 125) scale(.4)" opacity=".6"><use href="#post" x="90" y="0"/><use href="#post" x="250" y="0"/><rect x="80" y="160" width="180" height="10" fill="#2f2b28"/></g>
+          <polygon points="420,0 560,0 760,430 300,430" fill="url(#g-beam)" opacity=".6"/>
+          <rect y="428" width="900" height="2" fill="url(#g-temper)" opacity=".5"/>
+          <rect width="900" height="640" fill="url(#g-vign)"/><rect width="900" height="640" filter="url(#f-grain)" opacity=".16"/>
+        </svg>
+      </div>
+      <div class="space-txt"><h3>Salão de força</h3><p>14 racks, 6 plataformas de levantamento olímpico e anilhas calibradas de 0,5 a 25 kg. Piso de borracha de 40 mm.</p><span class="meta">1.100 m²</span></div>
+    </article>
+    <article class="space">
+      <div class="space-img">
+        <svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Esteiras alinhadas diante de janelas altas com luz da manhã">
+          <rect width="900" height="640" fill="#1a1c21"/>
+          <g opacity=".85"><rect x="60" y="40" width="160" height="330" fill="url(#g-window)"/><rect x="250" y="40" width="160" height="330" fill="url(#g-window)"/><rect x="440" y="40" width="160" height="330" fill="url(#g-window)"/><rect x="630" y="40" width="160" height="330" fill="url(#g-window)"/></g>
+          <g fill="#1a1c21"><rect x="60" y="200" width="730" height="6"/><rect x="136" y="40" width="6" height="330"/><rect x="326" y="40" width="6" height="330"/><rect x="516" y="40" width="6" height="330"/><rect x="706" y="40" width="6" height="330"/></g>
+          <rect y="370" width="900" height="270" fill="#15161a"/>
+          <polygon points="60,370 790,370 900,640 0,640" fill="#C9D4E4" opacity=".08"/>
+          <use href="#mill" x="70" y="470"/><use href="#mill" x="270" y="470"/><use href="#mill" x="470" y="470"/><use href="#mill" x="670" y="470"/>
+          <rect width="900" height="640" fill="url(#g-vign)"/><rect width="900" height="640" filter="url(#f-grain)" opacity=".16"/>
+        </svg>
+      </div>
+      <div class="space-txt"><h3>Galeria de cardio</h3><p>Esteiras curvas sem motor, remos, bikes de ar e escadas, de frente para janelas de 6 metros com luz natural.</p><span class="meta">480 m²</span></div>
+    </article>
+    <article class="space">
+      <div class="space-img">
+        <svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cordas navais suspensas e kettlebells sobre grama sintética">
+          <rect width="900" height="640" fill="#141312"/>
+          <rect x="0" y="40" width="900" height="14" fill="#2a2725"/>
+          <g fill="none" stroke="#3a3127" stroke-width="16" stroke-linecap="round"><path d="M200 54 C 210 220, 170 330, 200 470"/><path d="M330 54 C 320 200, 360 330, 330 470"/><path d="M600 54 C 610 230, 570 320, 610 470"/></g>
+          <g fill="none" stroke="#E9CF93" stroke-opacity=".2" stroke-width="3"><path d="M196 54 C 206 220, 166 330, 196 470"/><path d="M326 54 C 316 200, 356 330, 326 470"/></g>
+          <rect y="470" width="900" height="170" fill="#1d2019"/>
+          <g fill="#E9E4DA" opacity=".18"><rect x="0" y="540" width="900" height="3"/><rect x="0" y="600" width="900" height="3"/></g>
+          <use href="#bell" x="430" y="500"/><use href="#bell" x="510" y="510"/><use href="#bell" x="740" y="500"/>
+          <polygon points="250,0 420,0 560,470 140,470" fill="url(#g-beam)" opacity=".45"/>
+          <rect width="900" height="640" fill="url(#g-vign)"/><rect width="900" height="640" filter="url(#f-grain)" opacity=".16"/>
+        </svg>
+      </div>
+      <div class="space-txt"><h3>Estúdio funcional</h3><p>Raia de 30 metros para trenó e corrida, cordas, kettlebells de 4 a 48 kg e estrutura de suspensão para turmas de até 12 pessoas.</p><span class="meta">520 m²</span></div>
+    </article>
+    <article class="space">
+      <div class="space-img">
+        <svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sauna de madeira com luz quente ao lado de uma banheira de imersão fria">
+          <rect width="900" height="640" fill="#120d0a"/>
+          <g><rect x="0" y="0" width="520" height="640" fill="url(#g-wood)"/>
+          <g fill="#000" opacity=".35"><rect x="0" y="80" width="520" height="4"/><rect x="0" y="160" width="520" height="4"/><rect x="0" y="240" width="520" height="4"/><rect x="0" y="320" width="520" height="4"/><rect x="0" y="400" width="520" height="4"/><rect x="0" y="480" width="520" height="4"/></g>
+          <rect x="40" y="330" width="440" height="34" fill="#8a5a33"/><rect x="40" y="430" width="440" height="34" fill="#7a4e2c"/>
+          <ellipse cx="260" cy="120" rx="240" ry="110" fill="#F3C67A" opacity=".18" filter="url(#f-blur)"/></g>
+          <rect x="520" y="0" width="380" height="640" fill="#0f1318"/>
+          <ellipse cx="710" cy="500" rx="150" ry="46" fill="#1f2a36"/><ellipse cx="710" cy="492" rx="134" ry="36" fill="#3d6ba6" opacity=".55"/><ellipse cx="690" cy="486" rx="60" ry="10" fill="#C9D4E4" opacity=".35"/>
+          <rect x="560" y="500" width="300" height="140" fill="#161b22"/>
+          <rect x="518" y="0" width="4" height="640" fill="url(#g-temper)" opacity=".7"/>
+          <rect width="900" height="640" fill="url(#g-vign)"/><rect width="900" height="640" filter="url(#f-grain)" opacity=".16"/>
+        </svg>
+      </div>
+      <div class="space-txt"><h3>Ala de recuperação</h3><p>Sauna seca a 85 °C, banheira de imersão a 8 °C, sala de mobilidade e fisioterapeuta de plantão às terças e quintas.</p><span class="meta">300 m²</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- MODALIDADES -->
+<section class="programs band" id="treinos" aria-labelledby="programs-title">
+  <div class="programs-grid">
+    <div class="programs-intro">
+      <h2 id="programs-title" class="h2 reveal">Seis formas de treinar. Um só histórico.</h2>
+      <p class="reveal">Tudo o que você faz aqui, da série de agachamento à aula de mobilidade, entra no mesmo plano. Escolha por onde começar; o coach monta a combinação.</p>
+    </div>
+    <ul class="prog-list" data-accordion>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="true" aria-controls="p1" id="p1b"><span class="prog-name">Musculação</span><span class="prog-tag">Livre ou com plano</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p1" role="region" aria-labelledby="p1b"><div><p>Treino de força com periodização em blocos de quatro semanas. Avaliação inicial de mobilidade e cargas, revisão mensal com o coach responsável pela sua faixa de horário.</p></div></div>
+      </li>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="false" aria-controls="p2" id="p2b"><span class="prog-name">Personal training</span><span class="prog-tag">1 para 1</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p2" role="region" aria-labelledby="p2b" hidden><div><p>Sessões de 60 minutos com o mesmo profissional, em sala reservada se preferir. Indicado para retorno pós-lesão, preparação para provas ou quem quer correção técnica a cada repetição.</p></div></div>
+      </li>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="false" aria-controls="p3" id="p3b"><span class="prog-name">Funcional</span><span class="prog-tag">Turmas de até 12</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p3" role="region" aria-labelledby="p3b" hidden><div><p>Circuitos com trenó, kettlebell e peso corporal, em 45 minutos. Seis horários por dia, com níveis separados para quem está começando.</p></div></div>
+      </li>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="false" aria-controls="p4" id="p4b"><span class="prog-name">Levantamento olímpico</span><span class="prog-tag">Técnica</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p4" role="region" aria-labelledby="p4b" hidden><div><p>Arranco e arremesso ensinados por partes, com análise de vídeo em câmera lenta ao fim de cada sessão. Três turmas por semana.</p></div></div>
+      </li>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="false" aria-controls="p5" id="p5b"><span class="prog-name">Aulas coletivas</span><span class="prog-tag">Spinning, boxe, HIIT</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p5" role="region" aria-labelledby="p5b" hidden><div><p>Grade semanal de 40 aulas, com reserva pelo aplicativo até duas horas antes. Turmas pequenas para que o instrutor consiga corrigir quem está na última fila.</p></div></div>
+      </li>
+      <li class="prog">
+        <h3><button type="button" aria-expanded="false" aria-controls="p6" id="p6b"><span class="prog-name">Mobilidade e recuperação</span><span class="prog-tag">Todos os planos</span><i aria-hidden="true"></i></button></h3>
+        <div class="prog-body" id="p6" role="region" aria-labelledby="p6b" hidden><div><p>Aulas de 30 minutos focadas em quadril, coluna torácica e ombros, além de protocolo guiado de sauna e imersão fria.</p></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="plans band" id="planos" aria-labelledby="plans-title">
+  <div class="sec-head">
+    <div>
+      <h2 id="plans-title" class="h2 reveal">Planos</h2>
+      <p class="note">Valores demonstrativos, criados para este projeto de portfólio. Não são preços reais.</p>
+    </div>
+    <div class="billing" role="radiogroup" aria-label="Forma de pagamento">
+      <button type="button" role="radio" aria-checked="true" data-bill="m">Mensal</button>
+      <button type="button" role="radio" aria-checked="false" data-bill="a">Anual <small>2 meses grátis</small></button>
+      <span class="billing-thumb" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <div class="plan-cols">
+    <article class="plan">
+      <h3>Base</h3>
+      <p class="plan-for">Para quem já treina sozinho e quer um salão bom e vazio.</p>
+      <p class="price"><span class="cur">R$</span><span data-m="389" data-a="324">389</span><span class="per">/mês</span></p>
+      <p class="price-note" data-note-m="Sem fidelidade" data-note-a="Cobrado R$ 3.890 por ano">Sem fidelidade</p>
+      <a class="btn btn-ghost" href="#agendar" data-plan="Base">Escolher Base</a>
+    </article>
+    <article class="plan plan-main">
+      <p class="plan-flag">Escolha de 6 em cada 10 membros</p>
+      <h3>Plena</h3>
+      <p class="plan-for">Para quem quer evoluir com plano de treino e acompanhamento.</p>
+      <p class="price"><span class="cur">R$</span><span data-m="590" data-a="492">590</span><span class="per">/mês</span></p>
+      <p class="price-note" data-note-m="Sem fidelidade" data-note-a="Cobrado R$ 5.900 por ano">Sem fidelidade</p>
+      <a class="btn" href="#agendar" data-plan="Plena">Escolher Plena</a>
+    </article>
+    <article class="plan">
+      <h3>Forja</h3>
+      <p class="plan-for">Para quem quer um coach dedicado e resultados medidos de perto.</p>
+      <p class="price"><span class="cur">R$</span><span data-m="1.290" data-a="1.075">1.290</span><span class="per">/mês</span></p>
+      <p class="price-note" data-note-m="Sem fidelidade" data-note-a="Cobrado R$ 12.900 por ano">Sem fidelidade</p>
+      <a class="btn btn-ghost" href="#agendar" data-plan="Forja">Escolher Forja</a>
+    </article>
+  </div>
+
+  <div class="compare scroll">
+    <table class="cmp">
+      <caption class="sr">Comparação dos planos Base, Plena e Forja</caption>
+      <thead><tr><th scope="col">O que está incluído</th><th scope="col">Base</th><th scope="col">Plena</th><th scope="col">Forja</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Salão de força, cardio e funcional</th><td>Incluso</td><td>Incluso</td><td>Incluso</td></tr>
+        <tr><th scope="row">Ala de recuperação</th><td>2 vezes por semana</td><td>Livre</td><td>Livre</td></tr>
+        <tr><th scope="row">Avaliação física e de mobilidade</th><td>Na entrada</td><td>A cada 4 semanas</td><td>A cada 2 semanas</td></tr>
+        <tr><th scope="row">Plano de treino com coach</th><td><span class="no">Não incluso</span></td><td>Revisão mensal</td><td>Revisão semanal</td></tr>
+        <tr><th scope="row">Aulas coletivas e funcional</th><td>4 por mês</td><td>Ilimitadas</td><td>Ilimitadas</td></tr>
+        <tr><th scope="row">Sessões de personal training</th><td><span class="no">Não incluso</span></td><td><span class="no">Não incluso</span></td><td>8 por mês</td></tr>
+        <tr><th scope="row">Armário fixo e toalhas</th><td><span class="no">Não incluso</span></td><td>Toalhas</td><td>Armário e toalhas</td></tr>
+        <tr><th scope="row">Convidado por mês</th><td><span class="no">Não incluso</span></td><td>1</td><td>4</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="team band" id="coaches" aria-labelledby="team-title">
+  <div class="sec-head">
+    <h2 id="team-title" class="h2 reveal">Coaches que acompanham, não que observam de longe.</h2>
+    <p class="note">Profissionais fictícios, criados para demonstração.</p>
+  </div>
+  <ul class="coach-list">
+    <li class="coach reveal">
+      <div class="coach-img" style="--tone:#2c2420"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Retrato em silhueta da coach Helena Arruda"><use href="#portrait"/></svg></div>
+      <h3>Helena Arruda</h3><p class="role">Head coach de força</p><p>Mestre em fisiologia do exercício, 14 anos de prática com levantadores de potência. Responde pela periodização de todo o salão.</p>
+    </li>
+    <li class="coach reveal">
+      <div class="coach-img" style="--tone:#20252c"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Retrato em silhueta do coach Rafael Nóbrega"><use href="#portrait"/></svg></div>
+      <h3>Rafael Nóbrega</h3><p class="role">Levantamento olímpico</p><p>Ex-atleta de seleção estadual, especialista em técnica de arranco. Conduz as turmas de olímpico e a análise de vídeo.</p>
+    </li>
+    <li class="coach reveal">
+      <div class="coach-img" style="--tone:#2a2228"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Retrato em silhueta da fisioterapeuta Beatriz Kato"><use href="#portrait"/></svg></div>
+      <h3>Beatriz Kato</h3><p class="role">Fisioterapia e mobilidade</p><p>Fisioterapeuta esportiva com foco em ombro e quadril. Coordena os retornos pós-lesão junto aos personal trainers.</p>
+    </li>
+    <li class="coach reveal">
+      <div class="coach-img" style="--tone:#23261f"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Retrato em silhueta do coach Diego Sarmento"><use href="#portrait"/></svg></div>
+      <h3>Diego Sarmento</h3><p class="role">Funcional e condicionamento</p><p>Prepara corredores de montanha e atletas de provas híbridas. Desenha os circuitos semanais do estúdio funcional.</p>
+    </li>
+  </ul>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <g id="portrait">
+      <rect width="400" height="500" fill="currentColor"/>
+      <ellipse cx="330" cy="90" rx="220" ry="200" fill="#E9CF93" opacity=".16" filter="url(#f-blur)"/>
+      <rect x="0" y="0" width="400" height="500" fill="url(#g-steel)" opacity=".12"/>
+      <g transform="translate(40 30)">
+        <path d="M-60 520 C -40 400, 60 352, 170 340 C 290 334, 380 380, 420 520 Z" fill="#0c0b0a"/>
+        <path d="M140 270 L 150 350 L 230 350 L 236 270 Z" fill="#0c0b0a"/>
+        <path d="M120 180 C 118 110, 160 78, 205 82 C 258 86, 284 130, 278 190 C 274 240, 250 290, 200 296 C 150 292, 124 240, 120 180 Z" fill="#0c0b0a"/>
+        <path d="M262 118 C 286 160, 282 220, 256 268" stroke="#F3E2B8" stroke-opacity=".7" stroke-width="3" fill="none" filter="url(#f-soft)"/>
+        <path d="M290 360 C 330 380, 364 420, 380 480" stroke="#F3E2B8" stroke-opacity=".5" stroke-width="3" fill="none" filter="url(#f-soft)"/>
+        <path d="M236 300 C 240 320, 238 340, 232 352" stroke="#F3E2B8" stroke-opacity=".35" stroke-width="2" fill="none"/>
+      </g>
+      <rect width="400" height="500" fill="url(#g-vign)"/>
+      <rect width="400" height="500" filter="url(#f-grain)" opacity=".22"/>
+    </g>
+  </defs></svg>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="voices band" aria-labelledby="voices-title">
+  <h2 id="voices-title" class="sr">Relatos de membros</h2>
+  <div class="voices-wrap" data-voices>
+    <div class="voices-stage" aria-live="polite">
+      <figure class="voice is-on">
+        <blockquote><p>Em oito meses meu agachamento foi de 60 para 110 kg. Não por mágica: porque toda segunda alguém olhava minha planilha comigo.</p></blockquote>
+        <figcaption><strong>Marina C.</strong> 34 anos, plano Plena, membro há 8 meses</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote><p>Depois da cirurgia no joelho eu tinha medo de carga. A Beatriz e o meu personal montaram o retorno juntos, e hoje corro 10 km sem dor.</p></blockquote>
+        <figcaption><strong>Paulo R.</strong> 51 anos, plano Forja, membro há 1 ano e meio</figcaption>
+      </figure>
+      <figure class="voice">
+        <blockquote><p>Treino às 6h e nunca esperei por um rack. Para quem tem a agenda que eu tenho, isso vale mais do que qualquer aparelho novo.</p></blockquote>
+        <figcaption><strong>Camila T.</strong> 41 anos, plano Base, membro há 2 anos</figcaption>
+      </figure>
+    </div>
+    <div class="voices-ctl">
+      <div class="voices-dots" role="tablist" aria-label="Escolher relato">
+        <button type="button" role="tab" aria-selected="true" aria-label="Relato 1 de 3"><span></span></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Relato 2 de 3"><span></span></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Relato 3 de 3"><span></span></button>
+      </div>
+      <p class="note">Relatos fictícios, escritos para demonstração.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="visit band" id="visita" aria-labelledby="visit-title">
+  <div class="visit-grid">
+    <div class="visit-copy">
+      <h2 id="visit-title" class="h2 reveal">A duas quadras do metrô Fradique Coutinho.</h2>
+      <address>
+        Rua dos Pinheiros, 1309<br>Pinheiros, São Paulo, SP<br>CEP 05422-000
+        <span class="note">Endereço demonstrativo.</span>
+      </address>
+      <table class="hours">
+        <caption class="sr">Horários de funcionamento (demonstrativos)</caption>
+        <tbody>
+          <tr><th scope="row">Segunda a sexta</th><td>5h às 23h</td></tr>
+          <tr><th scope="row">Sábado</th><td>7h às 18h</td></tr>
+          <tr><th scope="row">Domingo e feriados</th><td>7h às 14h</td></tr>
+          <tr><th scope="row">Estacionamento com manobrista</th><td>2 horas sem custo</td></tr>
+        </tbody>
+      </table>
+      <div class="visit-ctas">
+        <a class="btn" href="#agendar">Falar com a recepção</a>
+        <p class="phone">Telefone e WhatsApp: (11) 3000-1309</p>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Mapa ilustrativo: a academia fica entre a Rua dos Pinheiros e a Rua Fradique Coutinho, perto da estação de metrô">
+      <svg viewBox="0 0 700 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="700" height="600" fill="#1b1a18"/>
+        <g stroke="#2b2926" stroke-width="22"><path d="M-20 140 L720 70"/><path d="M-20 330 L720 280"/><path d="M-20 520 L720 480"/><path d="M120 -20 L180 620"/><path d="M360 -20 L420 620"/><path d="M590 -20 L640 620"/></g>
+        <path d="M-20 430 C 200 390, 420 420, 720 360" stroke="#34312d" stroke-width="40" fill="none"/>
+        <g stroke="#3D6BA6" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none"><path d="M-20 600 L700 0"/></g>
+        <circle cx="236" cy="404" r="14" fill="#151413" stroke="#3D6BA6" stroke-width="4"/>
+        <g class="pin"><circle cx="420" cy="300" r="46" fill="#D8B06A" opacity=".16"/><circle cx="420" cy="300" r="12" fill="#D8B06A"/></g>
+        <g font-family="Schibsted Grotesk, sans-serif" font-size="15" fill="#8E877C">
+          <text x="40" y="432" transform="rotate(-6 40 432)">Rua dos Pinheiros</text>
+          <text x="372" y="40" transform="rotate(82 372 40)">R. Fradique Coutinho</text>
+          <text x="256" y="430" fill="#9fb4d6">Metrô Fradique Coutinho</text>
+          <text x="442" y="296" fill="#E9E4DA" font-weight="600" font-size="17">Têmpera</text>
+        </g>
+      </svg>
+      <span class="map-note">Mapa ilustrativo. Espaço reservado para Google Maps.</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final band" id="agendar" aria-labelledby="final-title">
+  <div class="final-word" aria-hidden="true"><span class="temper-strip"></span></div>
+  <div class="final-grid">
+    <div>
+      <h2 id="final-title" class="h-final reveal">Treine uma semana por nossa conta.</h2>
+      <p class="lead">Sete dias de acesso completo, uma avaliação com coach e uma sessão na ala de recuperação. Sem cartão de crédito. A recepção confirma o horário pelo WhatsApp.</p>
+    </div>
+    <form class="form" data-form novalidate>
+      <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required maxlength="80"><p class="err" id="e-nome"></p></div>
+      <div class="field"><label for="f-tel">WhatsApp</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required maxlength="16"><p class="err" id="e-tel"></p></div>
+      <fieldset class="field">
+        <legend>Melhor horário para treinar</legend>
+        <div class="chips">
+          <label><input type="radio" name="hora" value="manha" checked><span>Manhã</span></label>
+          <label><input type="radio" name="hora" value="tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="hora" value="noite"><span>Noite</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="f-plano">Plano de interesse</label>
+        <select id="f-plano" name="plano"><option value="">Ainda não sei</option><option>Base</option><option>Plena</option><option>Forja</option></select>
+      </div>
+      <button class="btn btn-wide" type="submit"><span class="btn-label">Pedir semana experimental</span></button>
+      <p class="form-ok" role="status" hidden></p>
+      <p class="note">Formulário de demonstração: nenhum dado é enviado ou guardado.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot band">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand brand-lg" href="#topo"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="6" width="32" height="6" fill="currentColor"/><rect x="17" y="12" width="6" height="22" fill="currentColor"/><rect x="4" y="32" width="32" height="2" fill="url(#g-temper)"/></svg><span>Têmpera</span></a>
+      <p>Clube de força e performance.<br>Pinheiros, São Paulo.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <h2 class="foot-h">Navegar</h2>
+      <a href="#clube">O clube</a><a href="#espacos">Espaços</a><a href="#treinos">Treinos</a><a href="#planos">Planos</a><a href="#coaches">Coaches</a>
+    </nav>
+    <div>
+      <h2 class="foot-h">Contato</h2>
+      <p>(11) 3000-1309<br>ola@tempera.example<br>Rua dos Pinheiros, 1309</p>
+    </div>
+    <div>
+      <h2 class="foot-h">Redes</h2>
+      <a href="https://instagram.com/" rel="noopener">Instagram</a><a href="https://www.youtube.com/" rel="noopener">YouTube</a><a href="https://www.strava.com/" rel="noopener">Strava</a>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <p>Têmpera é uma marca fictícia. Nomes, endereço, valores e relatos são demonstrativos.</p>
+    <p>Projeto de portfólio por <strong>309 Sites Empire</strong>, <span data-year>2026</span>.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Ações rápidas">
+  <a class="btn" href="#agendar">Agendar visita</a>
+  <a class="btn btn-ghost" href="#planos">Planos</a>
+</nav>
+
+<a href="../../index.html#vitrine" style="position:fixed;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:90;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:#16223A;color:#ECEAE5;font:600 12px/1 system-ui,sans-serif;letter-spacing:.06em;text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)" aria-label="Voltar ao portfólio da 309 Empire"><svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><g fill="#ECEAE5"><rect x="0" y="0" width="46" height="11"/><rect x="12" y="44.5" width="34" height="11"/><rect x="0" y="89" width="46" height="11"/><rect x="35" y="0" width="11" height="100"/><rect x="54" y="0" width="11" height="100"/><rect x="54" y="0" width="46" height="11"/><rect x="54" y="44.5" width="34" height="11"/><rect x="54" y="89" width="46" height="11"/></g></svg>Portfólio 309</a>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

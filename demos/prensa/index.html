@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.remove('no-js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prensa Smash Burger — Hambúrguer na chapa em Pinheiros e Santana</title>
+<meta name="description" content="Smash burger feito na hora: blend de 80 g prensado na chapa a 230 °C, pão de batata do dia e batata cortada na casa. Peça delivery ou monte o seu.">
+<meta name="theme-color" content="#F2B705">
+<link rel="canonical" href="https://prensaburger.example/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prensa Smash Burger">
+<meta property="og:description" content="Prensado na chapa, na sua mão em 6 minutos.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bowlby-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Prensa Smash Burger","servesCuisine":"Hambúrguer","priceRange":"$$","description":"Hamburgueria fictícia criada como demonstração de portfólio da 309 Sites Empire.","address":{"@type":"PostalAddress","streetAddress":"Rua Mourato Coelho, 309 (endereço demonstrativo)","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" data-nav>
+  <a class="logo" href="#topo" aria-label="Prensa Smash Burger, voltar ao início">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1A1410"/><path d="M10 22a14 10 0 0 1 28 0z" fill="#F2B705"/><rect x="9" y="25" width="30" height="5" rx="2.5" fill="#D62718"/><path d="M10 33h28a14 6 0 0 1-28 0z" fill="#F2B705"/></svg>
+    <span>Prensa</span>
+  </a>
+  <nav class="nav-links" aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#monte">Monte o seu</a><a href="#chapa">Como fazemos</a><a href="#unidades">Unidades</a></nav>
+  <button class="bag-btn" type="button" data-bag-open aria-label="Abrir sacola, 0 itens">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8zm4 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span>Sacola</span><b class="bag-count" data-bag-count>0</b>
+  </button>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn><span class="sr">Abrir menu</span><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <nav aria-label="Menu móvel"><a href="#cardapio">Cardápio</a><a href="#monte">Monte o seu</a><a href="#chapa">Como fazemos</a><a href="#unidades">Unidades</a></nav>
+  <p>Ter a dom, 18h às 23h30. Sáb e dom também no almoço.</p>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo" aria-labelledby="hero-title">
+  <div class="hero-type" aria-hidden="true"><span>SMASH</span></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="tag reveal-load" style="--d:.1s">Pinheiros e Santana, São Paulo</p>
+      <h1 id="hero-title" class="hero-title reveal-load" style="--d:.2s">Prensado na chapa. Na sua mão em 6 minutos.</h1>
+      <p class="hero-sub reveal-load" style="--d:.3s">Duas bolas de 80 g de blend de acém e peito, esmagadas a 230 °C até a borda virar renda. Queijo derretido em cima, pão de batata do dia embaixo.</p>
+      <div class="hero-ctas reveal-load" style="--d:.4s">
+        <a class="btn" href="#cardapio">Ver cardápio</a>
+        <a class="btn btn-alt" href="#monte">Montar o meu</a>
+      </div>
+    </div>
+    <figure class="hero-burger" data-hero-burger role="img" aria-label="Ilustração de um smash burger duplo com queijo, cebola e picles, montado camada por camada"></figure>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Prensado na hora</span><span>Pão de batata do dia</span><span>Batata cortada na casa</span><span>Sem congelado</span><span>Prensado na hora</span><span>Pão de batata do dia</span><span>Batata cortada na casa</span><span>Sem congelado</span></div></div>
+</section>
+
+<!-- CARDÁPIO -->
+<section class="menu-sec band" id="cardapio" aria-labelledby="menu-title">
+  <div class="sec-head">
+    <h2 id="menu-title" class="h2 reveal">Cardápio</h2>
+    <p class="note">Preços demonstrativos, criados para este projeto de portfólio.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Categorias do cardápio" data-tabs></div>
+  <div class="menu-list" data-menu-list role="tabpanel" aria-live="polite"></div>
+</section>
+
+<!-- MONTE O SEU -->
+<section class="build band" id="monte" aria-labelledby="build-title">
+  <div class="build-grid">
+    <div class="build-stage">
+      <figure class="build-burger" data-build-burger aria-hidden="true"></figure>
+      <p class="build-price"><span>Seu burger</span><b data-build-price>R$ 0,00</b></p>
+    </div>
+    <div class="build-panel">
+      <h2 id="build-title" class="h2 reveal">Monte o seu.</h2>
+      <p class="lead">Escolha quantas carnes, o queijo e o que vai por cima. O desenho muda junto.</p>
+      <form class="builder" data-builder>
+        <fieldset>
+          <legend>Carnes de 80 g</legend>
+          <div class="seg" data-seg="patties">
+            <label><input type="radio" name="patties" value="1"><span>1</span></label>
+            <label><input type="radio" name="patties" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="patties" value="3"><span>3</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Queijo</legend>
+          <div class="seg">
+            <label><input type="radio" name="cheese" value="cheddar" checked><span>Cheddar</span></label>
+            <label><input type="radio" name="cheese" value="prato"><span>Prato</span></label>
+            <label><input type="radio" name="cheese" value="none"><span>Sem</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Por cima</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="bacon"><span>Bacon <small>+ R$ 6</small></span></label>
+            <label><input type="checkbox" name="onion" checked><span>Cebola na chapa <small>+ R$ 3</small></span></label>
+            <label><input type="checkbox" name="pickles" checked><span>Picles <small>+ R$ 2</small></span></label>
+            <label><input type="checkbox" name="sauce" checked><span>Molho da casa <small>grátis</small></span></label>
+          </div>
+        </fieldset>
+        <button class="btn btn-dark" type="submit">Pôr na sacola</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FAZEMOS -->
+<section class="grill band" id="chapa" aria-labelledby="grill-title">
+  <h2 id="grill-title" class="h2 reveal">O que acontece na chapa.</h2>
+  <ol class="grill-steps">
+    <li class="reveal"><b>80 g</b><h3>Bola de blend</h3><p>Acém e peito moídos toda manhã na casa, 20% de gordura. Nunca congelado.</p></li>
+    <li class="reveal"><b>230 °C</b><h3>Prensa de 10 segundos</h3><p>A bola é esmagada com força contra a chapa. A borda frita e vira uma renda crocante.</p></li>
+    <li class="reveal"><b>90 s</b><h3>Virada e queijo</h3><p>Uma virada só. O queijo vai em cima ainda na chapa e derrete com o vapor do pão.</p></li>
+    <li class="reveal"><b>6 min</b><h3>Do pedido à mão</h3><p>Tempo médio entre o pedido no balcão e o burger embrulhado no papel.</p></li>
+  </ol>
+</section>
+
+<!-- UNIDADES -->
+<section class="stores band" id="unidades" aria-labelledby="stores-title">
+  <div class="sec-head">
+    <h2 id="stores-title" class="h2 reveal">Duas chapas em São Paulo.</h2>
+    <p class="note">Endereços e horários demonstrativos.</p>
+  </div>
+  <div class="store-list">
+    <article class="store reveal">
+      <h3>Pinheiros</h3>
+      <p>Rua Mourato Coelho, 309<br>A 5 minutos do metrô Fradique Coutinho</p>
+      <dl><div><dt>Ter a sex</dt><dd>18h às 23h30</dd></div><div><dt>Sáb e dom</dt><dd>12h às 23h30</dd></div><div><dt>Segunda</dt><dd>Fechado</dd></div></dl>
+      <p class="store-tag">Balcão, 22 lugares e delivery</p>
+    </article>
+    <article class="store reveal">
+      <h3>Santana</h3>
+      <p>Rua Voluntários da Pátria, 3090<br>Em frente à praça Dom João</p>
+      <dl><div><dt>Ter a sex</dt><dd>18h às 23h</dd></div><div><dt>Sáb e dom</dt><dd>12h às 23h</dd></div><div><dt>Segunda</dt><dd>Fechado</dd></div></dl>
+      <p class="store-tag">Só retirada e delivery</p>
+    </article>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" aria-labelledby="final-title">
+  <h2 id="final-title" class="final-title reveal">Fome agora?</h2>
+  <p>Delivery em até 35 minutos num raio de 4 km de cada unidade.</p>
+  <div class="final-ctas"><a class="btn btn-dark" href="#cardapio">Pedir delivery</a><button class="btn btn-alt-dark" type="button" data-bag-open>Ver sacola</button></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <a class="logo" href="#topo"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F2B705"/><path d="M10 22a14 10 0 0 1 28 0z" fill="#1A1410"/><rect x="9" y="25" width="30" height="5" rx="2.5" fill="#D62718"/><path d="M10 33h28a14 6 0 0 1-28 0z" fill="#1A1410"/></svg><span>Prensa</span></a>
+    <nav aria-label="Rodapé"><a href="#cardapio">Cardápio</a><a href="#monte">Monte o seu</a><a href="#chapa">Como fazemos</a><a href="#unidades">Unidades</a></nav>
+    <div><p>(11) 3000-0309<br>ola@prensaburger.example</p><a href="https://www.instagram.com/" rel="noopener">Instagram</a> <a href="https://www.tiktok.com/" rel="noopener">TikTok</a></div>
+  </div>
+  <div class="foot-legal"><p>Prensa Smash Burger é uma marca fictícia. Endereços, preços e horários são demonstrativos.</p><p>Projeto de portfólio por <strong>309 Sites Empire</strong>, <span data-year>2026</span>.</p></div>
+</footer>
+
+<!-- SACOLA -->
+<div class="drawer-scrim" data-scrim hidden></div>
+<aside class="drawer" data-drawer aria-labelledby="bag-title" role="dialog" aria-modal="true" hidden>
+  <div class="drawer-head"><h2 id="bag-title">Sua sacola</h2><button class="x" type="button" data-bag-close aria-label="Fechar sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
+  <ul class="bag-list" data-bag-list></ul>
+  <div class="bag-empty" data-bag-empty><p>A sacola está vazia.</p><a class="btn" href="#cardapio" data-bag-close>Escolher no cardápio</a></div>
+  <div class="drawer-foot" data-bag-foot hidden>
+    <p class="bag-total"><span>Total</span><b data-bag-total>R$ 0,00</b></p>
+    <button class="btn btn-dark" type="button" data-checkout>Finalizar pedido</button>
+    <p class="note">Demonstração: nenhum pedido é enviado.</p>
+  </div>
+</aside>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<dialog class="done" data-done aria-labelledby="done-t">
+  <h2 id="done-t">Pedido de demonstração.</h2>
+  <p>No site real, aqui você escolheria entrega ou retirada, pagaria com Pix ou cartão e acompanharia o pedido pelo WhatsApp.</p>
+  <button class="btn btn-dark" type="button" data-done-close>Voltar ao site</button>
+</dialog>
+
+<a href="../../index.html#vitrine" style="position:fixed;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:90;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:#16223A;color:#ECEAE5;font:600 12px/1 system-ui,sans-serif;letter-spacing:.06em;text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)" aria-label="Voltar ao portfólio da 309 Empire"><svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><g fill="#ECEAE5"><rect x="0" y="0" width="46" height="11"/><rect x="12" y="44.5" width="34" height="11"/><rect x="0" y="89" width="46" height="11"/><rect x="35" y="0" width="11" height="100"/><rect x="54" y="0" width="11" height="100"/><rect x="54" y="0" width="46" height="11"/><rect x="54" y="44.5" width="34" height="11"/><rect x="54" y="89" width="46" height="11"/></g></svg>Portfólio 309</a>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
